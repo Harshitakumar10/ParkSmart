@@ -6,8 +6,10 @@
 
 ## 📌 About Project
 
-ParkSmart is a smart parking management system that helps users find available parking spaces, reduces parking time, and provides an efficient and user-friendly parking experience.
+ParkSmart is a smart parking management system that helps users find available parking spaces, reduces parking time, and provides an efficient and user-friendly parking experience. 
 
 ## 💻 Project Notebook
 
 [View ParkSmart Jupyter Notebook](ParkSmart_Campus_New.ipynb)
+
+## 📂 Dataset used is the parking+birmingham.zip
